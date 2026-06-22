@@ -1,24 +1,120 @@
-# 💫 About Me:
-Engineering student at ESEO, passionate about software development, artificial intelligence and entrepreneurship.  <br>I enjoy building practical and scalable projects, from web applications (PHP, MySQL) to algorithmic problem-solving in Python.  <br><br>Currently focused on improving my technical skills, developing impactful projects, and exploring innovative ways to create value through technology.  <br><br>🚀 Always open to collaboration on ambitious and meaningful tech projects.  <br>💡 Interested in AI-powered applications, web development, and business-oriented tech solutions.  
+<!-- ╔══════════════════════════════════════════════════════════════╗
+     ║                         H E A D E R                          ║
+     ╚══════════════════════════════════════════════════════════════╝ -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:1f1708,100:0d0d0d&text=Lazare%20Gnahouam%C3%A9&fontSize=46&fontColor=E5C07B&fontAlignY=40&desc=Software%20Engineer%20%7C%20AI%20Builder%20%7C%20Founder%20of%20Swiky%20Agency&descSize=15&descAlign=50&descAlignY=62&animation=fadeIn&section=header" alt="header banner" />
+</div>
 
+<!-- ── Animated typing intro ────────────────────────────────────── -->
+<div align="center">
+  <a href="https://github.com/website-20">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=E5C07B&center=true&vCenter=true&width=640&height=60&lines=Engineering+student+%40+ESEO+Angers;Founder+of+Swiky+Agency;I+build+AI-powered+web+experiences;Full-stack+%7C+Python+%7C+React+%7C+Vue;Bridging+tech+%7C+France+x+West+Africa" alt="Typing SVG" />
+  </a>
+</div>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/erazal.2021) 
+<!-- ── Badges ───────────────────────────────────────────────────── -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=website-20&label=PROFILE+VIEWS&color=E5C07B&style=flat-square" alt="profile views" />
+  &nbsp;
+  <a href="https://github.com/website-20"><img src="https://img.shields.io/github/followers/website-20?label=Follow&style=social" alt="github follow" /></a>
+  &nbsp;
+  <a href="https://instagram.com/erazal.2021"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="instagram" /></a>
+</div>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=plastic&logo=vuedotjs&logoColor=%234FC08D) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=website-20&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=website-20&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=website-20&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:E5C07B,100:0d0d0d&height=3" />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=website-20&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<!-- ╔══════════════════════════════════════════════════════════════╗
+     ║                        A B O U T   M E                       ║
+     ╚══════════════════════════════════════════════════════════════╝ -->
+## 🚀 About Me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+<img align="right" width="34%" src="https://skillicons.dev/icons?i=python,react,vue,flask,ts,nextjs&theme=dark&perline=2" alt="stack" />
 
----
-[![](https://visitcount.itsvg.in/api?id=website-20&icon=2&color=0)](https://visitcount.itsvg.in)
+- 🎓 &nbsp;Engineering student at **ESEO Angers** (Prépa TI) — France
+- 🛠️ &nbsp;Founder of **Swiky Agency**, a Franco-Togolese 🇹🇬🇫🇷 web studio
+- 💻 &nbsp;Full-stack developer crafting **AI-powered web experiences**
+- 🧠 &nbsp;Building **Mini JARVIS** — a local voice assistant (Python · PyQt6 · Ollama)
+- 🎨 &nbsp;Obsessed with **"Clean Tech Luxury"** design — glass, motion, detail
+- 🌍 &nbsp;Bridging technology between **France & West Africa**
+- 💬 &nbsp;Ask me about **React, Vue, Python** — or building products from scratch
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+> *"From scalable web apps to game dev and systems programming —*  
+> *I turn ambitious ideas into polished, production-ready products."*
+
+<br clear="both"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:E5C07B,100:0d0d0d&height=3" />
+
+<!-- ╔══════════════════════════════════════════════════════════════╗
+     ║                      T E C H   S T A C K                     ║
+     ╚══════════════════════════════════════════════════════════════╝ -->
+## 🧰 Tech Stack
+
+<div align="center">
+
+**Languages**  
+<img src="https://skillicons.dev/icons?i=python,js,ts,php,cpp,html,css&theme=dark" alt="languages" />
+
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,vite&theme=dark" alt="frontend" />
+
+**Backend &amp; Database**  
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mysql,postgres,mongodb,supabase&theme=dark" alt="backend and database" />
+
+**Tools &amp; Deployment**  
+<img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,figma&theme=dark" alt="tools" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:E5C07B,100:0d0d0d&height=3" />
+
+<!-- ╔══════════════════════════════════════════════════════════════╗
+     ║                  G I T H U B   A N A L Y T I C S             ║
+     ╚══════════════════════════════════════════════════════════════╝ -->
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=website-20&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=false&title_color=E5C07B&icon_color=E5C07B&text_color=D4D0C8&bg_color=0D0D0D&border_color=2D2A24&border_radius=10" alt="github stats" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=website-20&hide_border=false&background=0D0D0D&border=2D2A24&stroke=2D2A24&ring=E5C07B&fire=E5C07B&currStreakNum=D4D0C8&currStreakLabel=E5C07B&sideNums=D4D0C8&sideLabels=D4D0C8&dates=8B8678&border_radius=10" alt="github streak" />
+</div>
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=website-20&layout=compact&include_all_commits=true&count_private=true&langs_count=10&hide_border=false&title_color=E5C07B&text_color=D4D0C8&bg_color=0D0D0D&border_color=2D2A24&border_radius=10" alt="top languages" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=website-20&bg_color=0D0D0D&color=E5C07B&line=E5C07B&point=FFFFFF&area=true&area_color=E5C07B&hide_border=false&border_color=2D2A24&custom_title=Contribution%20Activity&radius=10" alt="activity graph" />
+</div>
+
+<!-- ── Trophies ─────────────────────────────────────────────────── -->
+## 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=website-20&theme=gruvbox&no-bg=true&no-frame=true&margin-w=8&margin-h=8&column=7" alt="trophies" />
+</div>
+
+<!-- ── Dev quote ────────────────────────────────────────────────── -->
+## ✍️ Dev Quote of the Day
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox" alt="dev quote" />
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:E5C07B,100:0d0d0d&height=3" />
+
+<!-- ╔══════════════════════════════════════════════════════════════╗
+     ║                  C O N T R I B U T I O N   S N A K E         ║
+     ╚══════════════════════════════════════════════════════════════╝ -->
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/website-20/website-20/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/website-20/website-20/output/github-contribution-grid-snake.svg" />
+    <img alt="snake animation eating contributions" src="https://raw.githubusercontent.com/website-20/website-20/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+<!-- ── Footer ───────────────────────────────────────────────────── -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0d0d0d,100:1f1708&section=footer&text=Let%27s%20build%20something%20great%20together%20%E2%9C%A8&fontSize=16&fontColor=E5C07B&fontAlignY=68&animation=fadeIn" alt="footer" />
